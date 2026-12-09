@@ -1,0 +1,31 @@
+
+### GET semua inventaris
+GET http://localhost:3000/api/inventaris
+
+###
+
+### GET inventaris berdasarkan ID
+GET http://localhost:3000/api/inventaris/5
+
+###
+
+### POST menambahkan inventaris
+POST http://localhost:3000/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Laptop",
+  "kategori": "Perangkat Komputer",
+  "jumlah": 10,
+  "kondisi": "Baik",
+  "lokasi": "Laboratorium Komputer"
+}
+
+###
+
+### GET ID yang tidak ditemukan
+GET http://localhost:3000/api/inventaris/99
+
+
+### GET inventaris berdasarkan ID setelah POST
+GET http://localhost:3000/api/inventaris/5
