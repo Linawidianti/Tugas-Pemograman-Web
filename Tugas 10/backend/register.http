@@ -1,0 +1,36 @@
+### 1. POST registrasi dengan data valid
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "nama": "Lina Widianti",
+  "email": "lina@example.com",
+  "password": "belajarkoding123",
+  "umur": 19
+}
+
+###
+
+### 2. POST registrasi dengan data tidak valid
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "nama": "Li",
+  "email": "lina-email",
+  "password": "12345",
+  "umur": 15
+}
+
+###
+
+### 3. POST registrasi dengan umur bukan angka
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "nama": "Lina Widianti",
+  "email": "lina@example.com",
+  "password": "belajarkoding123",
+  "umur": "19"
+}
